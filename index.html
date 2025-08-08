@@ -2,142 +2,159 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portofolio Annisa</title>
   <link rel="stylesheet" href="style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
+  <!-- Header -->
 
-  <!-- Header dengan gambar background -->
-  <header id="home" class="hero">
-    <nav class="navbar">
-      <a href="#home">Beranda</a> 
-      <a href="#about">Tentang</a>
-      <a href="#projects">Proyek</a>
-      <a href="#skills">Keahlian</a>
-      <a href="#contact">Kontak</a>
-    </nav>
-
+  <nav class="navbar">
+    <a href="#home">Beranda</a>
+    <a href="#about">Tentang</a>
+    <a href="#projects">Proyek</a>
+    <a href="#services">Jasa</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+  <header id="home" class="hero fade-in">
     <div class="hero-content">
       <h1>Selamat Datang 👋</h1>
       <h1>Halo, saya <span class="highlight">Annisa Dila Kamilah</span></h1>
       <p class="subtitle">Mahasiswa Informatika yang antusias membangun aplikasi digital dan aktif sebagai Freelancer.</p>
       <blockquote class="quote">"Koding bukan hanya soal logika, tapi juga tentang menciptakan sesuatu yang berdampak."</blockquote>
-    </div>    
+    </div>
   </header>
 
-  <section id="about">
-    <div class="about-container">
-      <div class="about-container fade-in">
-        <div class="about-img">
-          <img src="img/foto me.jpg" alt="Foto Annisa Dila Kamilah" />
+<!-- Tentang -->
+<section id="about" class="fade-in">
+  <div class="about-container">
+    <div class="about-img">
+      <img src="img/foto me.jpg" alt="Foto Annisa Dila Kamilah" />
+    </div>
+    <div class="about-text">
+      <h2>Annisa Dila Kamilah</h2>
+      <h3>Freelancer | Mahasiswa Informatika</h3>
+      <p>Saya adalah mahasiswa aktif jurusan <strong>Teknik Informatika</strong> yang memiliki minat kuat dalam <strong>pengembangan aplikasi web</strong> dan <strong>pemrograman</strong>. Berpengalaman dalam membangun antarmuka yang responsif, serta terbiasa bekerja dengan berbagai teknologi.</p>
+      <h4>Keahlian saya mencakup:</h4>
+      <div class="skills-grid">
+        <div class="skill-card">
+          🌐 <span><strong>Frontend:</strong> HTML, CSS, JavaScript, Bootstrap</span>
         </div>
-      <div class="about-text">
-        <h2>Annisa Dila Kamilah</h2>
-        <h3>Freelancer</h3>
-        <p>
-          Saya adalah mahasiswa aktif jurusan <strong>Teknik Informatika</strong> yang memiliki minat besar dalam dunia <strong>pengembangan aplikasi web</strong> dan <strong>pemrograman</strong>. Saya suka mempelajari teknologi baru, membangun proyek secara mandiri, dan terus mengasah skill di bidang <strong>Full Stack Development</strong>.
-        </p>
-        <p>
-          Berpengalaman dalam mengembangkan berbagai aplikasi, baik berbasis web maupun desktop, dengan menggunakan <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, <strong>PHP</strong>, dan <strong>Java</strong>. Saya juga memahami pengelolaan database serta pembuatan antarmuka pengguna yang responsif dan ramah pengguna.
-        </p>
-        <ul class="info-list">
-          <li>📍 <strong>Dari :</strong> Cipaku, Ciamis, Jawa Barat</li>
-          <li>🏡 <strong>Tinggal  :</strong> Kota Ciamis, Jawa Barat</li>
-          <li>🎂 <strong>Usia :</strong> 20 Tahun</li>
-          <li>👩‍💻 <strong>Jenis Kelamin  :</strong> Perempuan</li>
-        </ul>        
-        <a href="#" class="cv-button">Download CV</a>
+        <div class="skill-card">
+          🛠️ <span><strong>Backend:</strong> PHP, Laravel, MySQL</span>
         </div>
-      </div>
+        <div class="skill-card">
+          💻 <span><strong>Desktop App:</strong> Java GUI (NetBeans)</span>
+        </div>
+        <div class="skill-card">
+          📦 <span><strong>Tools:</strong> Git, GitHub, VS Code</span>
+        </div>
+      </div>           
+      <a href="cv/CV-Magang.pdf" target="_blank" class="cv-button">Download CV</a>
     </div>
-  </section>
-  
-  
-  <section id="projects">
-    <h2>Proyek</h2>
-  
-    <div class="project-card">
-      <img src="img/spp.png" alt="Aplikasi Pembayaran SPP" class="project-img" />
-      <div class="project-text">
-        <h3>Aplikasi Pembayaran SPP</h3>
-        <p>
-          Aplikasi pembayaran SPP yang dibangun menggunakan HTML, CSS, dan Bootstrap. 
-          Aplikasi ini memiliki fitur pembuatan tagihan, riwayat pembayaran, serta cetak bukti transaksi.
-          Desain antarmuka yang responsif memudahkan pengguna untuk melakukan pembayaran dengan cepat dan efisien.
-        </p>
-      </div>
-    </div>
-  
-    <div class="project-card">
-      <img src="img/perpustakaan.png" alt="Sistem Informasi Perpustakaan" class="project-img" />
-      <div class="project-text">
-        <h3>Sistem Informasi Perpustakaan GUI</h3>
-        <p>
-          Aplikasi desktop yang dibuat menggunakan Java GUI dan MySQL untuk pengelolaan buku, anggota, dan transaksi peminjaman. 
-          Aplikasi ini memudahkan pustakawan dalam melakukan pendataan dan monitoring koleksi buku.
-        </p>
-      </div>
-    </div>
-  </section>    
+  </div>
+</section>
 
-  <section id="skills">
-    <h2>Keahlian</h2>
-    <div class="skills-container">
-      <div class="skill-card">
-        <h3>🌐 Frontend</h3>
-        <p>HTML, CSS, JavaScript, Bootstrap</p>
+  <!-- Proyek -->
+  <section id="projects" class="fade-in">
+    <h2>Proyek</h2>
+    <div class="project-list">
+      <div class="project-card fade-in">
+        <img src="img/spp.png" alt="Aplikasi Pembayaran SPP" class="project-img" />
+        <div class="project-text">
+          <h3>Aplikasi Pembayaran SPP</h3>
+          <p>Dibuat dengan HTML, CSS, Bootstrap. Fitur: tagihan, riwayat pembayaran, dan cetak bukti transaksi.</p>
+        </div>
       </div>
-      <div class="skill-card">
-        <h3>🛠 Backend</h3>
-        <p>PHP, Laravel, MySQL</p>
+      <div class="project-card fade-in">
+        <img src="img/perpustakaan.png" alt="Sistem Perpustakaan" class="project-img" />
+        <div class="project-text">
+          <h3>Sistem Informasi Perpustakaan</h3>
+          <p>Desktop app dengan Java GUI & MySQL. Mengelola buku, anggota, dan transaksi peminjaman.</p>
+        </div>
       </div>
-      <div class="skill-card">
-        <h3>💻 Desktop App</h3>
-        <p>Java GUI, NetBeans</p>
+    </div>
+  </section>  
+
+  <!-- Jasa -->
+  <section id="services" class="fade-in">
+    <h2>Jasa yang Ditawarkan</h2>
+    <div class="services-container">
+      <div class="service-card fade-in">
+        <h3>📄 Landing Page</h3>
+        <p>Desain dan pengembangan halaman promosi profesional.</p>
       </div>
-      <div class="skill-card">
-        <h3>📦 Tools</h3>
-        <p>Git, GitHub, VS Code</p>
+      <div class="service-card fade-in">
+        <h3>📝 Portofolio & Blog</h3>
+        <p>Website pribadi untuk karya dan artikel, SEO-friendly.</p>
+      </div>
+      <div class="service-card fade-in">
+        <h3>🖥 Aplikasi Web & Desktop</h3>
+        <p>App berbasis web & desktop lengkap dengan database.</p>
       </div>
     </div>
   </section>
-  
-  <section id="contact">
-    <h2>Kontak</h2>
+
+  <!-- Kontak -->
+  <section id="contact" class="fade-in">
+    <h2>Hubungi Kami</h2>
     <div class="contact-container">
-      <div class="contact-card">
-        📧 <strong>Email:</strong>
-        <a href="mailto:annisadilak@gmail.com">annisadilak@gmail.com</a>
+      <form action="https://formsubmit.co/annisadilak@gmail.com" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Nama Lengkap" required />
+        <div class="form-row">
+          <input type="email" name="email" placeholder="Alamat Email" required />
+          <select name="subject" required>
+            <option value="" disabled selected>Pilih Subyek</option>
+            <option value="jasa">Permintaan Jasa Website</option>
+            <option value="kolaborasi">Ingin Kolaborasi</option>
+            <option value="portofolio">Pertanyaan Tentang Portofolio</option>
+            <option value="harga">Tanya Harga / Estimasi</option>
+            <option value="kerjasama">Kerjasama Proyek</option>
+            <option value="penawaran">Penawaran Kerja</option>
+            <option value="lainnya">Lainnya</option>
+          </select>
+        </div>
+        <textarea name="message" placeholder="Pesan..." required></textarea>
+        <button type="submit" class="submit-btn">Kirim Pesan</button>
+      </form>
+      <div id="alert-success" style="display:none; color: green; margin-top: 10px;">
+        ✅ Pesan berhasil dikirim!
       </div>
-      <div class="contact-card">
-        💼 <strong>LinkedIn:</strong>
-        <a href="https://www.linkedin.com/in/annisa-dila-kamilah-b5254b373/" target="_blank">linkedin.com/in/annisadila</a>
-      </div>
-      <div class="contact-card">
-        🐱 <strong>GitHub:</strong>
-        <a href="https://github.com/adik0310" target="_blank">github.com/annisadila</a>
-      </div>
-  
-      <div class="map-card">
-        <h3>📍 Lokasi Saya</h3>
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63340.24151830118!2d108.32413430694244!3d-7.329300116308636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f5771f7b48a4b%3A0x8f2759ed58c037e7!2sCiamis%2C%20Kabupaten%20Ciamis%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1691223437587!5m2!1sid!2sid"
-          width="100%" height="300" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
-      </div>
+        <div class="contact-container">
+      <div class="contact-card">📧 <strong>Email:</strong> <a href="mailto:annisadilak@gmail.com">annisadilak@gmail.com</a></div>
+      <div class="contact-card">💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/annisa-dila-kamilah-b5254b373/" target="_blank">linkedin.com/in/annisadila</a></div>
+      <div class="contact-card">🐱 <strong>GitHub:</strong> <a href="https://github.com/adik0310" target="_blank">github.com/annisadila</a></div>
+    </div>
     </div>
   </section>
-  
-  <footer class="footer">
+
+  <!-- Footer -->
+  <footer class="footer fade-in">
     <p>Copyright &copy; <span id="year"></span>. Annisa Dila Kamilah</p>
   </footer>
-  
+
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
-  </script>  
-
+  </script>
   <script src="script.js"></script>
+  <script>
+    const fadeElements = document.querySelectorAll('.fade-in');
+  
+    const appearOnScroll = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, {
+      threshold: 0.1,
+    });
+  
+    fadeElements.forEach(el => {
+      appearOnScroll.observe(el);
+    });
+  </script>
+  
 </body>
 </html>
